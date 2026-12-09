@@ -26,11 +26,6 @@ dependencies:
   - name: wa-task-batch-service
     version: ~0.1.0
     repository: 'oci://hmctsprod.azurecr.io/helm'
-    alias: wa-initiation-batch
-    condition: wa.taskBatchCron.enabled
-  - name: wa-task-batch-service
-    version: ~0.1.0
-    repository: 'oci://hmctsprod.azurecr.io/helm'
     alias: wa-reconfiguration-batch
     condition: wa.reconfigurationBatchCron.enabled
   - name: wa-task-batch-service
