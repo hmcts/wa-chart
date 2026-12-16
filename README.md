@@ -8,6 +8,8 @@ The Work Allocation services require the CCD services and Azure Service Bus to w
 
 ## Usage
 
+Camunda initiates tasks on creation in preview. Scheduled retries for tasks that remain unconfigured require a separately provisioned `TASK_INITIATION_FAILURES` CronJob.
+
 Add the dependency in Chart.yml
 
 ```yaml
